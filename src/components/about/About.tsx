@@ -1,5 +1,5 @@
  import "./about.css";
- import AboutImg from "../../assets/profile.jpg";
+ import AboutImg from "../../assets/profile1.png";
 import CV from "../../assets/IvanDancil - RESUME.pdf"
  import Info from './Info'
 
